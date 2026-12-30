@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora Vet Web</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>🐾 Calculadora Vet Web</h1>
+      <p>Ferramenta de apoio para conferir cálculos veterinários. Ela não recomenda doses: a dose deve ser prescrita por um médico-veterinário.</p>
+    </header>
+
+    <section class="card">
+      <h2>Dose em mL</h2>
+      <label>Peso do animal (kg)
+        <input id="pesoDose" type="text" inputmode="decimal" placeholder="Ex.: 12,5" />
+      </label>
+      <label>Dose prescrita (mg/kg)
+        <input id="dosePrescrita" type="text" inputmode="decimal" placeholder="Ex.: 2" />
+      </label>
+      <label>Concentração do produto (mg/mL)
+        <input id="concentracao" type="text" inputmode="decimal" placeholder="Ex.: 10" />
+      </label>
+      <button id="calcularDose" type="button">Calcular dose</button>
+      <p id="resultadoDose" class="resultado" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <h2>Fluidoterapia</h2>
+      <label>Peso do animal (kg)
+        <input id="pesoFluido" type="text" inputmode="decimal" placeholder="Ex.: 10" />
+      </label>
+      <label>Desidratação estimada (%)
+        <input id="desidratacao" type="text" inputmode="decimal" placeholder="Ex.: 5" />
+      </label>
+      <label>Manutenção (mL/kg/dia)
+        <input id="manutencao" type="text" inputmode="decimal" placeholder="Ex.: 60" />
+      </label>
+      <label>Período de reposição do déficit (horas)
+        <input id="horasReposicao" type="text" inputmode="decimal" placeholder="Ex.: 24" />
+      </label>
+      <button id="calcularFluido" type="button">Calcular fluidoterapia</button>
+      <p id="resultadoFluido" class="resultado" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <h2>Necessidade energética (RER)</h2>
+      <label>Peso do animal (kg)
+        <input id="pesoRer" type="text" inputmode="decimal" placeholder="Ex.: 10" />
+      </label>
+      <button id="calcularRer" type="button">Calcular RER</button>
+      <p id="resultadoRer" class="resultado" aria-live="polite"></p>
+    </section>
+
+    <footer>
+      <p>Projeto de estudo de Ivan Fernandes, estudante de Análise e Desenvolvimento de Sistemas e formando em Medicina Veterinária.</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
